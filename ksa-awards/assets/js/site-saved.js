@@ -26,7 +26,7 @@ window.KSA_SAVED_CONFIG={
   "start": "탐사 시작",
   "title": "붉은 행성에서\n모든 지수를 찾고, 행운을 잡아라!"
  },
- "eyebrow": "Korean Standards Association · Index & Awards",
+ "eyebrow": "Korean Standards Association · Index",
  "highlight": "1위",
  "homepages": {
   "cqi": "https://ks-cqi.ksa.or.kr/ks-cqi/index.do",
@@ -185,8 +185,8 @@ window.KSA_SAVED_CONFIG={
    "method": "고객 설문 + 채널 진단",
    "name": "디지털고객경험지수",
    "song": {
-    "audio": "asset:e513be4ddd85d0b25ee28accbc310f19",
-    "dur": 17.9,
+    "audio": "asset:80dae078f6fdb7d883ac9e6885d8e867",
+    "dur": 42.2,
     "text": "",
     "title": ""
    },
@@ -297,8 +297,8 @@ window.KSA_SAVED_CONFIG={
    "method": "고객 설문조사",
    "name": "한국품질만족지수",
    "song": {
-    "audio": "asset:5505a00e8d07f357f1c7efc594a5e9f9",
-    "dur": 31.6,
+    "audio": "asset:328f19d4c2da8492aaae83215e7a4cc4",
+    "dur": 63.6,
     "text": "",
     "title": ""
    },
@@ -521,6 +521,6 @@ window.KSA_SAVED_CONFIG={
    "t": "인증 수여"
   }
  ],
- "title1": "고객이 고른 1위,",
+ "title1": "고객이 선택한 1위,",
  "title2": "한국표준협회가 증명합니다"
 };
